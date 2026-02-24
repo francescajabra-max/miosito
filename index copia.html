@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prada - Digital Product Passport</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header id="main-header">
+        <div class="header-content">
+            <div class="header-left">Digital Product Passport</div>
+            <div class="header-logo">
+                <img src="media/lllogo.png" alt="Prada Logo" class="logo-img">
+            </div>
+            <div class="header-right">
+                <div class="menu-icon"></div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="title-section">
+            <div class="title-left">
+                <p>Prada Collection</p>
+                <h1>Antic Buckles Bag</h1>
+            </div>
+            <div class="auth-badge">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="white">
+                    <path
+                        d="M12 2L3 7v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V7l-9-5zm-2 16l-4-4 1.41-1.41L10 15.17l7.59-7.59L19 9l-9 9z" />
+                </svg>
+                Authenticity Verified - Blockchain Certified
+            </div>
+        </div>
+
+        <div class="bento-grid">
+            <!-- 1. Our Material Journey -->
+            <div class="bento-section">
+                <h2>1. Composizione e Materiali</h2>
+                <div class="info-card" onclick="showInfo('material')">
+                    <div class="images-row">
+                        <div class="icon-thumb icon-materiali img-main"></div>
+                    </div>
+                    <h3>Composizione e materiali</h3>
+                    <p>Fornita da concerie certificate LWG situate in Italia. Focus su eccellenza qualitativa e
+                        longevità.</p>
+                </div>
+            </div>
+
+            <!-- 2. Product Visual -->
+            <div class="bento-section">
+                <h2>Product Showcase</h2>
+                <div class="product-image">
+                    <img src="media/pradabag.png" alt="Prada Bag">
+                </div>
+            </div>
+
+            <!-- 2. Impronta ambientale -->
+            <div class="bento-section">
+                <h2>2. Impronta ambientale</h2>
+                <div class="info-card" onclick="showInfo('duration')">
+                    <div class="icon-thumb icon-impronta"></div>
+                    <h3>Impronta ambientale</h3>
+                    <p>Informazioni sulle emissioni di CO₂, iniziative ambientali e valutazione del rischio idrico.</p>
+                </div>
+            </div>
+
+            <!-- 3. Distribuzione -->
+            <div class="bento-section">
+                <h2>3. Distribuzione</h2>
+                <div class="info-card" onclick="showInfo('distro')">
+                    <div class="icon-thumb icon-distribuzione"></div>
+                    <h3>Distribuzione</h3>
+                    <p>Dettagli su logistica, supply chain e distribuzione a basso impatto.</p>
+                </div>
+            </div>
+
+            <!-- 4. Durata e riparabilità -->
+            <div class="bento-section">
+                <h2>4. Durata e riparabilità</h2>
+                <div class="info-card" onclick="showInfo('impact')">
+                    <div class="icon-thumb icon-durata"></div>
+                    <h3>Durata e riparabilità</h3>
+                    <p>Programmi di cura e riparazione per garantire la longevità dell'accessorio nel tempo.</p>
+                </div>
+            </div>
+            <!-- 5. Fine della vita utile e riciclaggio -->
+            <div class="bento-section">
+                <h2>5. Fine della vita utile e riciclaggio</h2>
+                <div class="info-card" onclick="showInfo('endlife')">
+                    <div class="icon-thumb icon-fine-vita"></div>
+                    <h3>Fine della vita utile e riciclaggio</h3>
+                    <p>Guida alle opzioni di riciclo e alla gestione del prodotto al termine del suo utilizzo.</p>
+                </div>
+            </div>
+            <!-- 6. Certificazione Sostenibile -->
+            <div class="bento-section">
+                <h2>6. Certificazione Sostenibile</h2>
+                <div class="info-card" onclick="showInfo('cert')">
+                    <div class="icon-thumb icon-certificazione"></div>
+                    <h3>Certificazione Sostenibile</h3>
+                    <p>Standard ufficiali e certificazioni internazionali che attestano l'impegno per l'ambiente.</p>
+                </div>
+            </div>
+        </div>
+
+
+
+
+        <!-- Popolato dinamicamente da JS -->
+        <div id="material" class="info-content" style="display:none">
+            <strong>Pelle principale:</strong> Calfskin (vitello) con trattamento antiqued/vintage – pelle di vitello di
+            alta qualità, conciata e trattata per un effetto invecchiato, morbida ma resistente, con grana naturale o
+            leggermente goffrata.<br><br>
+            <strong>Fodera interna:</strong> Nappa leather (pelle morbida di agnello o vitello) o microfibra
+            coordinata.<br><br>
+            <strong>Hardware:</strong> Metallo placcato oro o argento (ottone o lega), fibbie decorative, borchie e
+            placca logo "PRADA".<br><br>
+            <strong>Tracolla/manici:</strong> Pelle coordinata, spesso staccabile e regolabile.<br><br>
+            <strong>Percentuale materiali riciclati:</strong> Nessun contenuto riciclato dichiarato per questo modello
+            (a differenza di Re-Nylon); focus su qualità premium e durabilità piuttosto che su riciclato.
+        </div>
+        <div id="impact" class="info-content" style="display:none">
+            <strong>Durata:</strong> La pelle saffiano è progettata per durare decenni (resistente, invecchia bene con
+            patina naturale); struttura robusta con 83+ pezzi assemblati con precisione industriale +
+            artigianale.<br><br>
+            <strong>Riparabilità:</strong> Prada offre servizi after-sales ufficiali (riparazioni in boutique o centri
+            autorizzati); hardware sostituibile, pelle trattabile con creme per manutenzione.<br><br>
+            <strong>Longevità:</strong> Design timeless (Galleria dal 2007) promuove possesso prolungato; garanzia
+            estesa e cura consigliata per massimizzare vita utile.<br><br>
+            <strong>Circolarità:</strong> Alta grazie a qualità; resale forte su mercati secondari.
+        </div>
+        <div id="distro" class="info-content" style="display:none">
+            <strong>Supply chain:</strong> Produzione principalmente in Italia (es. Valvigna facility near Arezzo,
+            energizzata rinnovabili al 100%, senza gas).<br><br>
+            <strong>Trasporti:</strong> Ottimizzati per ridurre emissioni (parte di piano Scope 3); logistica
+            europea/globale con focus su efficienza.<br><br>
+            <strong>Sostenibilità:</strong> Prada aderisce a iniziative come Fashion Pact e European Accelerator per
+            decarbonizzare la supply chain; distribuzione boutique/direct-to-consumer riduce intermediari.<br><br>
+            <strong>Tracciabilità:</strong> Migliorata con blockchain/Aura per alcuni prodotti.
+        </div>
+        <div id="duration" class="info-content" style="display:none">
+            <strong>Carbon footprint:</strong> Alto impatto tipico delle borse in pelle (stima 50-150 kg CO₂e per borsa
+            luxury simile), principalmente da allevamento bovino, concia e supply chain (Scope 3 >70% per materie
+            prime).<br><br>
+            <strong>Iniziative Prada:</strong> Target SBTi approvati (riduzione Scope 1+2 superata del 34% vs 2019 già
+            nel 2023-2024); conversione progressiva a materiali lower-impact; membership LWG per concerie a basso
+            consumo idrico/chimico; piano per ridurre impatto biodiversità e deforestazione tramite tracciabilità dalla
+            fattoria.<br><br>
+            <strong>Impatto idrico/biodiversità:</strong> Concia tradizionale consuma acqua; Prada collabora con WWF per
+            water risk assessment e Animal Welfare Policy per migliorare benessere animale.<br><br>
+            <strong>Complessivo:</strong> Non tra i modelli più sostenibili (Re-Nylon riduce fino al 90% vs nylon
+            vergine), ma beneficia delle riduzioni generali del Gruppo (focus su transizione per leather goods).
+        </div>
+        <div id="endlife" class="info-content" style="display:none">
+            <strong>Riciclabilità:</strong> Pelle conciata non è facilmente riciclabile come plastica; fine vita tipica:
+            riuso/resale o donazione (Prada non ha programma specifico per riciclo pelle su larga scala).<br><br>
+            <strong>Iniziative:</strong> Promozione riparazione per estendere vita; upcycling in altre linee.<br><br>
+            <strong>Disassemblaggio:</strong> Possibile separare componenti (pelle, metallo, fodera) per
+            recupero.<br><br>
+            <strong>Impatto:</strong> Borsa durevole riduce rifiuti; resale/second-hand prolunga ciclo (economia
+            circolare indiretta).
+        </div>
+        <div id="cert" class="info-content" style="display:none">
+            <strong>LWG (Leather Working Group):</strong> Fornitori di pelle auditati/certificati (target alto % per
+            Gruppo).<br><br>
+            <strong>SBTi (Science Based Targets initiative):</strong> Target approvati per riduzione emissioni
+            (allineati 1.5°C).<br><br>
+            <strong>Altre:</strong> Animal Welfare Policy; compliance RSL; no fur dal 2020; packaging FSC per parte del
+            cartone.
+        </div>
+
+        <div id="overlay-backdrop" class="overlay-backdrop" onclick="hideInfo()"></div>
+        <div id="info-overlay">
+            <div id="info-box">
+                <span id="info-text"></span>
+            </div>
+            <br><br>
+            <span style="text-decoration: underline; cursor: pointer; color: #666;" onclick="hideInfo()">Chiudi</span>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-links">
+            <span>Prada.com</span>
+            <span>Sustainability Report</span>
+            <span>Privacy Policy</span>
+            <span>Legal</span>
+        </div>
+        <p>&copy; 2026 PRADA - Digital Product Passport</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
